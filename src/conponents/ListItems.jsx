@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 
 function ListItems() {
   const [items, setItems] = useState([])
@@ -11,6 +11,7 @@ function ListItems() {
   }
 
   useEffect(() => {
+    // eslint-disable-next-line no-console
     console.log('Компонент ListItems обновлен')
   }, []) // <-- намеренная ошибка была здесь
 
